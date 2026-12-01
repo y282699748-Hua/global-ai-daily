@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-01",
+  "label": "12.01",
+  "year": "2026",
+  "coverageDate": "2026-11-30",
+  "coverageLabel": "11.30",
+  "items": [
+    {
+      "category": "AI模型与训练",
+      "title": "AI模型“遗忘”测试揭示信息是否真正消失",
+      "summary": "研究发现，当AI模型被要求‘遗忘’信息时，标准测试可能无法准确判断信息是否真正消失。在测试中，Llama-3 2-3B-Instruct模型在72.3%的对抗尝试中仍泄露了目标信息，而未尝试遗忘的模型泄露率仅为3%。研究通过TOFU基准测试，验证了信息是否真正被遗忘的挑战。原文未给出可比较的量化结果",
+      "explanation": "当AI被要求忘记某些信息时，现有的测试方法可能无法真正判断信息是否真的被删除。就像你告诉一个朋友‘忘记某件事’，但朋友可能仍然记得，只是没有主动说出来。这项研究发现，AI模型在被要求‘遗忘’后，仍可能在不同提问方式下泄露信息。",
+      "sources": [
+        {
+          "label": "Microsoft Research",
+          "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+        }
+      ]
+    },
+    {
+      "category": "AI伦理与安全",
+      "title": "OpenAI提出共享AI安全标准的初步框架",
+      "summary": "OpenAI提出共享AI安全标准的初步框架，旨在确保人类始终掌握未来方向。该框架强调在AI发展过程中保持人类的控制权，同时通过商业、国家和人类三个维度推动负责任的AI发展。原文未给出可比较的量化结果。",
+      "explanation": "AI的发展应该让人类保持主导地位，就像开车时驾驶员始终掌握方向盘一样，不能让AI完全控制决策。",
+      "sources": [
+        {
+          "label": "OpenAI News",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        }
+      ]
+    }
+  ]
+}
