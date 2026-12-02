@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-03",
+  "label": "12.03",
+  "year": "2026",
+  "coverageDate": "2026-12-02",
+  "coverageLabel": "12.02",
+  "items": [
+    {
+      "category": "AI应用",
+      "title": "企业用户对前沿模型的使用增长",
+      "summary": "数据显示，企业用户在2026年4月20日至11月22日期间，每周向前沿模型的请求量增长了3.5倍，而整体请求量增长了1.4倍。技术领域用户更频繁使用前沿模型，且模型能力提升与使用增长呈正相关。原文未给出可比较的量化结果",
+      "explanation": "企业用户现在使用前沿模型的频率是七个月前的三倍，这意味着他们越来越依赖这些强大的AI模型来处理复杂任务。",
+      "sources": [
+        {
+          "label": "OpenAI News",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+        }
+      ]
+    },
+    {
+      "category": "AI硬件",
+      "title": "NVIDIA Groq 3 LPX 支持低延迟量子计算任务",
+      "summary": "NVIDIA Groq 3 LPX 是一种包含 256 个语言处理单元的机架级系统，专为低延迟 AI 推理设计。其 LPU 在量子错误纠正解码任务中，相比 CPU 的 PyMatching 提速超十倍，相比 GPU 的 Relay-BP 降低两序量级的延迟。每个机架内 16 个 LPU 通过直接芯片到芯片链接连接，支持高吞吐量和 10 微秒级响应时间。",
+      "explanation": "NVIDIA 的新硬件能快速处理量子计算中的错误纠正任务，就像让电脑更快地完成复杂计算一样，但专门针对量子计算的特殊需求优化。",
+      "sources": [
+        {
+          "label": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/"
+        }
+      ]
+    }
+  ]
+}
