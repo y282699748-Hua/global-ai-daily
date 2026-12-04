@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-04",
+  "label": "12.04",
+  "year": "2026",
+  "coverageDate": "2026-12-03",
+  "coverageLabel": "12.03",
+  "items": [
+    {
+      "category": "人工智能",
+      "title": "NVIDIA Alpamayo 2 Edge 机器人导航模型",
+      "summary": "NVIDIA推出Alpamayo 2 Edge模型，该模型拥有2亿参数，能通过摄像头观察和自然语言指令预测机器人移动路径。在复杂环境中，该模型能实现零样本导航，并在采矿地形中通过监督微调提升轨迹精度。模型预测8个未来路径点，每个点包含坐标和方向角，输出形状为8×3。",
+      "explanation": "这个模型就像机器人有了‘大脑’，能根据看到的景象和人的指令，自动规划移动路线，即使在没有先例的复杂环境中也能导航。”}}</think>",
+      "sources": [
+        {
+          "label": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/"
+        }
+      ]
+    }
+  ]
+}
