@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-08",
+  "label": "12.08",
+  "year": "2026",
+  "coverageDate": "2026-12-07",
+  "coverageLabel": "12.07",
+  "items": [
+    {
+      "category": "AI研发",
+      "title": "基于代理的AI模型开发方法",
+      "summary": "亚马逊Nova Forge文档提到使用超过100亿个领域数据作为大规模CPT。该方法从模型外围系统出发，结合现有模型、数据和防护机制，快速验证业务价值，仅在系统无法缩小差距时才训练定制模型。这种方法帮助企业更高效地利用自有数据开发AI模型。",
+      "explanation": "这种方法就像先搭建一个框架，再根据框架的需求逐步完善细节，而不是直接从零开始构建整个系统。",
+      "sources": [
+        {
+          "label": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/"
+        }
+      ]
+    },
+    {
+      "category": "AI操作系统",
+      "title": "AWS Quick：如何运行和协调代理",
+      "summary": "AWS Quick通过agentic OS实现代理的长期运行和协调。该系统允许代理在任务持续时间内保持工作状态，即使用户关闭窗口也能继续处理。在DRACO基准测试中，AWS Quick得分最高（82）。系统基于确定性协调器和隔离工作节点，确保崩溃容忍和任务协调。",
+      "explanation": "AWS Quick像操作系统一样管理代理，让代理在任务完成前持续工作，即使用户离开也能继续处理。它像电脑一样协调多个代理，确保它们在需要时能继续工作，不会因为一个代理出错而影响其他任务。",
+      "sources": [
+        {
+          "label": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/"
+        }
+      ]
+    },
+    {
+      "category": "AI应用",
+      "title": "强化学习优化生物医学数据库代理",
+      "summary": "强化学习将数据库代理的准确率从47.8%提升至73.2%，同时将前沿模型的token使用量减少75%。该技术通过训练专用模型处理重复的数据库任务，使前沿模型能专注于更广泛的科研规划与分析。原文未给出可比较的量化结果",
+      "explanation": "通过训练专门处理数据库任务的模型，可以让大型模型专注于更重要的科研工作，就像让员工分工合作，提高整体效率。",
+      "sources": [
+        {
+          "label": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/"
+        }
+      ]
+    }
+  ]
+}
