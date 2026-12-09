@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-09",
+  "label": "12.09",
+  "year": "2026",
+  "coverageDate": "2026-12-08",
+  "coverageLabel": "12.08",
+  "items": [
+    {
+      "category": "图像处理",
+      "title": "Google Search 推出 Nano Banana 3 图像模型",
+      "summary": "Google Search 推出全新图像模型 Nano Banana 3，支持图片创建与编辑，提供透明背景功能。该模型在指令遵循、角色一致性及现实知识方面有显著提升，使用户能更精确地调整图像。原文未给出可比较的量化结果。",
+      "explanation": "Google Search 现在可以帮用户创建和修改图片，就像用画笔在纸上涂改一样，还能让图片背景透明，方便用户在搜索结果中找到想要的图像。",
+      "sources": [
+        {
+          "label": "Google AI",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        }
+      ]
+    },
+    {
+      "category": "AI硬件",
+      "title": "Amazon Ergo 与 NVIDIA Vera Rubin 和 Blackwell 配合提升编码代理工作负载处理能力",
+      "summary": "Amazon Ergo 模型通过混合滑动窗口和全局注意力机制，在 NVIDIA Vera Rubin NVL72 上实现每秒 89,500 个 token 的 GPU 处理速度，系统级达 650 万 token/s。该模型拥有 1 万亿参数，每 token 活跃参数 550 亿，上下文窗口达 100 万 token，专为编码代理和长周期任务设计。但原文未给出可比较的量化结果。",
+      "explanation": "Amazon Ergo 是一个能处理复杂编码任务的 AI 模型，它能快速处理大量代码，像一个能同时看很多本书的超级书虫，帮助程序员在多个文件间来回查找和修改代码。",
+      "sources": [
+        {
+          "label": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/"
+        }
+      ]
+    },
+    {
+      "category": "AI硬件",
+      "title": "Odyssey在Amazon EC2 P6-B200实例上实现实时世界模型推理",
+      "summary": "Odyssey通过将实时世界模型推理从NVIDIA H100迁移到NVIDIA B200，提升了Blackwell速度提升倍数从1.6x到2.1x。Odyssey-2 Max需要6倍于前代的浮点运算（FLOPs），在相同硬件上仅实现6.3帧/秒，低于16帧/秒目标。迁移到B200 GPU被视为实现目标的快速路径。",
+      "explanation": "Odyssey通过升级硬件，让AI系统能更快处理实时数据，比如机器人控制或游戏生成，确保低延迟成为关键。",
+      "sources": [
+        {
+          "label": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/"
+        }
+      ]
+    },
+    {
+      "category": "AI图像生成",
+      "title": "Nano Banana 3带来精准图像编辑控制",
+      "summary": "Nano Banana 3支持图像精确编辑，可实现透明背景和多轮提示一致性。模型可将图像放大至8K，支持1K/2K原生输出，并可扩展至4K/8K。官方称其在多轮提示下能保持主体一致性，但未提供具体量化结果。",
+      "explanation": "Nano Banana 3就像一个能精准调整图片细节的工具，你可以像剪贴画一样单独修改图片中的物体，而其他部分保持不变，就像在画布上单独编辑一个部分。",
+      "sources": [
+        {
+          "label": "Google DeepMind",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+        }
+      ]
+    }
+  ]
+}
