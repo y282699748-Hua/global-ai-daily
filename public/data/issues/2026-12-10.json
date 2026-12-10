@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-10",
+  "label": "12.10",
+  "year": "2026",
+  "coverageDate": "2026-12-09",
+  "coverageLabel": "12.09",
+  "items": [
+    {
+      "category": "汽车设计",
+      "title": "OpenAI 与马自达合作利用AI重塑汽车设计",
+      "summary": "OpenAI与马自达合作开发AI工具Astra，通过高精度模拟测试数百种汽车设计，发现一种设计在局部压力亏损方面比量产车低12.8%，且比基准CX-5车型降低3%的阻力。该工具能加速优化过程，通过模拟数据训练代理，提升汽车碰撞安全性和空气动力学性能。原文未给出可比较的量化结果",
+      "explanation": "Astra是一种AI工具，能帮助汽车设计师更快地找到更安全、更省油的汽车形状，就像用计算机‘试穿’不同衣服，找到最合适的款式。",
+      "sources": [
+        {
+          "label": "OpenAI News",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+        }
+      ]
+    },
+    {
+      "category": "AI能耗",
+      "title": "AI能耗与水资源使用量",
+      "summary": "最新研究显示，回答ChatGPT和Codex的查询消耗约33瓦时电量，相当于电视15秒的耗电量；同时消耗约97毫升水，约为茶匙的五分之一。该数据基于2026年7月实际请求和数据中心记录，涵盖90百分位的查询。",
+      "explanation": "AI运行需要消耗电力和水资源，就像电视使用电能一样，但具体用量取决于查询的复杂程度。",
+      "sources": [
+        {
+          "label": "OpenAI News",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+        }
+      ]
+    },
+    {
+      "category": "AI应用",
+      "title": "AgentCore支付实现安全的代理支付",
+      "summary": "AgentCore支付通过加密技术确保交易安全，允许用户提前批准特定金额的购买，例如当价格低于150美元时自动购买。该系统使用SHA-256哈希和JSON Web签名技术，确保交易信息仅在授权范围内传输，且审批有效期为15分钟。原文未给出可比较的量化结果。",
+      "explanation": "AgentCore支付像一个安全的数字锁，用户可以提前设置购买规则，系统会自动执行这些规则，但只有在用户批准后才会完成交易，且交易信息会被加密处理，确保安全。",
+      "sources": [
+        {
+          "label": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/"
+        }
+      ]
+    }
+  ]
+}
