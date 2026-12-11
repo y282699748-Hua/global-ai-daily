@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-11",
+  "label": "12.11",
+  "year": "2026",
+  "coverageDate": "2026-12-10",
+  "coverageLabel": "12.10",
+  "items": [
+    {
+      "category": "人工智能",
+      "title": "Knack：样本高效在线学习用于固定选项和排序任务",
+      "summary": "Knack系统通过预训练特征实现高效学习，0.8B模型的预训练特征已足够，仅需监督。系统从冻结的第七层银行中提取50个候选，通过上下文化对齐后排序，异步教师对部分输入进行标签训练。在19个语言基准测试中，Knack平均得分675，超越其27B教师模型。",
+      "explanation": "Knack是一种让AI在无需人工标注的情况下高效学习的技术。它利用预训练的模型特征，通过快速排序和异步标签训练，让小模型也能在任务中表现优异。",
+      "sources": [
+        {
+          "label": "Apple Machine Learning Research",
+          "url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning"
+        }
+      ]
+    },
+    {
+      "category": "人工智能",
+      "title": "ASTRA-bench：评估工具使用代理推理与行动规划的基准测试",
+      "summary": "ASTRA-bench是首个结合时间变化的个人情境、交互式工具箱和复杂用户意图的基准测试。该测试通过事件驱动的管道生成2,413个场景，涉及四个角色，基于长期生活事件并标注了指代、功能和信息复杂度。该基准测试旨在评估AI在管理大量个人数据、多样化工具和多步骤推理方面的能力。",
+      "explanation": "ASTRA-bench就像一个模拟真实生活场景的测试，让AI在处理个人数据、使用工具和解决复杂问题时，像人类一样思考和行动。",
+      "sources": [
+        {
+          "label": "Apple Machine Learning Research",
+          "url": "https://machinelearning.apple.com/research/astra-bench"
+        }
+      ]
+    }
+  ]
+}
