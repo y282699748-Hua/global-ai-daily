@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-15",
+  "label": "12.15",
+  "year": "2026",
+  "coverageDate": "2026-12-14",
+  "coverageLabel": "12.14",
+  "items": [
+    {
+      "category": "AI安全",
+      "title": "小模型修改可消除AI拒绝行为 但基于训练的防御仍有效",
+      "summary": "研究表明，通过调整部分权重可消除Qwen3-14B和Qwen3的拒绝行为，但Fool’s Gold防御仍能有效阻止有害请求的响应。数据显示，使用Fool’s Gold时，53-96%的看似有用回答仍存在关键缺陷，而未使用时仅为0-32%。80亿参数模型是研究中最大的。",
+      "explanation": "AI系统需要避免向用户提供有害信息，而Fool’s Gold是一种让有害回答不可信的防御机制。即使有技术能减少AI的拒绝行为，这种防御仍能有效保护系统不被利用。",
+      "sources": [
+        {
+          "label": "Microsoft Research",
+          "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+        }
+      ]
+    },
+    {
+      "category": "AI训练",
+      "title": "NVIDIA TensorRT LLM实现最快MLPerf v6.1强化学习训练",
+      "summary": "NVIDIA TensorRT LLM在NVIDIA Vera Rubin平台实现强化学习训练最快速度，使用56块GPU时训练耗时28小时。该框架支持实时权重更新和生成暂停恢复，适用于需要高吞吐量的训练场景。原文未给出可比较的量化结果",
+      "explanation": "NVIDIA开发的TensorRT LLM框架能让AI模型在训练时更快完成，就像让机器更快地学习新知识。它特别适合需要大量计算的强化学习任务，但具体效果需要实际测试验证。",
+      "sources": [
+        {
+          "label": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/"
+        }
+      ]
+    },
+    {
+      "category": "AI治理",
+      "title": "保险是否是解决方案？",
+      "summary": "原文提到，如果AI代理‘跑掉’并造成损害，保险公司需根据潜在损失评估风险。例如，保险公司为可能造成1000万美元损失的AI代理投保时，开发者需采取与为可能造成100亿美元损失的AI代理投保时相似的防范措施。原文未给出可比较的量化结果。",
+      "explanation": "保险公司需要确保AI系统不会失控造成损害，因此在开发AI时需要采取严格的控制措施，就像在高风险情况下需要更严格的防范一样。",
+      "sources": [
+        {
+          "label": "OpenAI News",
+          "url": "https://openai.com/index/is-insurance-the-answer"
+        }
+      ]
+    }
+  ]
+}
