@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-17",
+  "label": "12.17",
+  "year": "2026",
+  "coverageDate": "2026-12-16",
+  "coverageLabel": "12.16",
+  "items": [
+    {
+      "category": "AI安全",
+      "title": "Gemini Titanium提升网络安全防御能力",
+      "summary": "Gemini Titanium通过深度分析Chromium多进程架构，发现5倍于同类模型的已验证漏洞，包括140个未知漏洞。其在漏洞修复方面表现更优，97%的测试案例中生成高质量补丁。该模型能在15分钟内完成复杂漏洞利用，远超传统方法。",
+      "explanation": "Gemini Titanium就像一个超级侦探，能快速发现隐藏的网络安全问题，比以往方法更快更准确地找到漏洞并修复，保护用户数据安全。",
+      "sources": [
+        {
+          "label": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        }
+      ]
+    },
+    {
+      "category": "AI应用",
+      "title": "Sevii利用Amazon Bedrock构建自主网络安全防御代理",
+      "summary": "Sevii基于Amazon Bedrock构建自主防御平台，利用Cyber Warrior代理实现威胁的快速检测与修复。据CrowdStrike报告，2025年平均网络攻击爆发时间缩短至29分钟，最快仅27秒。该系统适用于处理大规模网络资产的组织，如拥有约10万资产的美国大型学区。",
+      "explanation": "Sevii利用AI技术让系统能像人类一样快速发现并处理网络威胁，就像一个能自动识别并阻止入侵的‘网络安全卫士’。",
+      "sources": [
+        {
+          "label": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/"
+        }
+      ]
+    }
+  ]
+}
