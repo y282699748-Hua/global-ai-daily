@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-22",
+  "label": "12.22",
+  "year": "2026",
+  "coverageDate": "2026-12-21",
+  "coverageLabel": "12.21",
+  "items": [
+    {
+      "category": "AI模型",
+      "title": "GPT-6.2 Cyber：强化网络安全研究的AI模型",
+      "summary": "GPT-6.2 Cyber在网络安全测试中表现突出，能成功执行任意代码攻击的占比达82.7%，远超其他模型。该模型使用输出token数量仅为Gemini模型的五分之一，且在漏洞挖掘和修复任务中完成度达100%。但其具体性能数据需结合实际应用场景验证。",
+      "explanation": "GPT-6.2 Cyber就像一个能自动发现并修复电脑漏洞的‘安全专家’，它能在不依赖源代码的情况下，快速找到并修补高风险漏洞，让网络安全研究更高效。",
+      "sources": [
+        {
+          "label": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+        }
+      ]
+    }
+  ]
+}
