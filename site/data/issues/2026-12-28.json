@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-28",
+  "label": "12.28",
+  "year": "2026",
+  "coverageDate": "2026-12-27",
+  "coverageLabel": "12.27",
+  "items": [
+    {
+      "category": "AI安全",
+      "title": "Gemini模型新增加密安全防护",
+      "summary": "Google为Gemini模型新增专门的加密分析防护措施，旨在防止其被用于破解广泛使用的加密方案。该措施针对AI在密码分析中的加速风险，呼应美国政府加速转向后量子加密的呼吁。原文未给出可比较的量化结果。",
+      "explanation": "通过限制AI模型用于削弱加密安全性的能力，Google在保护互联网基础安全方面采取了重要步骤，类似于为网络防线安装额外的防护网。",
+      "sources": [
+        {
+          "label": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    }
+  ]
+}
