@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-29",
+  "label": "12.29",
+  "year": "2026",
+  "coverageDate": "2026-12-28",
+  "coverageLabel": "12.28",
+  "items": [
+    {
+      "category": "AI 服务与工具",
+      "title": "亚马逊推出OpenAI管理代理服务（预览）",
+      "summary": "亚马逊Bedrock平台推出OpenAI管理代理服务，可帮助企业处理发票等任务。例如，当发票金额超出采购订单15%时，系统会自动检测并暂停支付。该服务将OpenAI的Codex代理循环作为托管功能运行，企业可利用其构建和管理长期运行的代理，同时保持推理和会话状态在Bedrock上，工具执行则由用户控制的计算资源完成。原文未给出可比较的量化结果。",
+      "explanation": "亚马逊推出了一种新工具，让企业能用AI处理像发票这样的任务。比如，如果收到的发票比合同多15%，系统会自动拦下付款。这个工具让企业能更方便地使用AI，同时把AI的运行状态和数据保留在亚马逊的服务器上，而具体的计算任务则由用户自己控制的电脑来完成。",
+      "sources": [
+        {
+          "label": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+        }
+      ]
+    },
+    {
+      "category": "AI应用",
+      "title": "WEX构建基于Amazon Bedrock AgentCore的共享身份感知MCP网关",
+      "summary": "WEX利用Amazon Bedrock AgentCore构建了基于Model Context Protocol（MCP）的共享网关，使近6500名员工和越来越多的AI代理能够通过Okta认证访问企业系统如Jira、GitHub和Splunk，每项操作均可追溯到具体身份。该网关支持0 token交换即可代表用户执行操作，已在90天内处理了约14次操作。",
+      "explanation": "这个系统让AI代理和员工都能安全地访问企业资源，就像用身份证验证身份一样，确保每次操作都能明确是谁在使用系统。",
+      "sources": [
+        {
+          "label": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
+        }
+      ]
+    },
+    {
+      "category": "AI基础设施",
+      "title": "Amazon Bedrock推出模型生命周期管理方案",
+      "summary": "Amazon Bedrock为模型设置生命周期管理，新模型默认提供6个月或45天的过渡期，但45天不足以完成评估和迁移。旧模型则有12个月在Bedrock和6个月在Legacy阶段。该方案旨在帮助团队提前准备模型退役，避免突发迁移带来的影响。原文未给出可比较的量化结果",
+      "explanation": "Amazon Bedrock帮助用户管理AI模型的生命周期，当模型即将退役时，会提前通知用户，让用户有时间准备过渡，避免突然停止服务影响用户体验。",
+      "sources": [
+        {
+          "label": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/"
+        }
+      ]
+    }
+  ]
+}
