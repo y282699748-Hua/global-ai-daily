@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-30",
+  "label": "12.30",
+  "year": "2026",
+  "coverageDate": "2026-12-29",
+  "coverageLabel": "12.29",
+  "items": [
+    {
+      "category": "AI基础设施",
+      "title": "无需人类或浏览器：通过Amazon Bedrock AgentCore实现受控模型访问",
+      "summary": "Amazon Bedrock AgentCore允许编码代理在无人类或浏览器的情况下，通过OAuth 2.0客户端凭证授权流程实现受控的模型访问。该方案要求使用特定版本的boto3和Docker工具链，以构建支持ARM64架构的容器镜像并推送到Amazon ECR。原文未给出可比较的量化结果。",
+      "explanation": "这项技术让计算机程序在没有人工干预的情况下，也能安全地调用AI模型，就像给程序配备一个‘身份卡’，确保它只能访问授权的资源。",
+      "sources": [
+        {
+          "label": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/"
+        }
+      ]
+    }
+  ]
+}
