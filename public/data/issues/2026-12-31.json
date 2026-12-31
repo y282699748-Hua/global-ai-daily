@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "label": "12.31",
+  "year": "2026",
+  "coverageDate": "2026-12-30",
+  "coverageLabel": "12.30",
+  "items": [
+    {
+      "category": "AI应用",
+      "title": "Senpex利用Amazon Bedrock AgentCore构建物流MCP服务器",
+      "summary": "Senpex通过Amazon Bedrock AgentCore构建物流MCP服务器，使调度员能用自然语言查询实时运营数据，响应时间缩短至60秒内。该系统可管理数百名司机和数千份每日订单，通过内置的身份和可观测性功能，确保请求通过OAuth认证，提升安全性。",
+      "explanation": "Senpex利用AI技术让调度员能像和人对话一样查询物流数据，快速得到结果，避免了以往需要开发人员编写查询语句的繁琐过程。",
+      "sources": [
+        {
+          "label": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/"
+        }
+      ]
+    },
+    {
+      "category": "人工智能",
+      "title": "Amazon SageMaker 优化生成式AI推理推荐现已支持HyperPod集群",
+      "summary": "Amazon SageMaker现在支持在HyperPod集群上运行生成式AI推理推荐。通过测试，12xlarge节点在收到第一个测试请求前耗时12分钟，负载测试三个配置耗时58分钟。该系统能根据用户流量自动推荐最佳的LLM服务配置，包括GPU数量、解码方式等参数。但原文未给出可比较的量化结果。",
+      "explanation": "这项技术帮助用户自动选择最适合他们需求的AI模型服务配置，就像在超市里根据你的购物清单推荐最合适的货架位置一样，让复杂的AI服务选择变得更简单。",
+      "sources": [
+        {
+          "label": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/"
+        }
+      ]
+    }
+  ]
+}
